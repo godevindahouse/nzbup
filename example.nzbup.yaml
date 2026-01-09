@@ -1,0 +1,16 @@
+db_name: nzbup.db
+aria2c:
+  jsonrpc: http://localhost:6800/jsonrpc
+  ws: ws://localhost:6800/jsonrpc
+  token: aria2_secret_token
+usenet:
+  ngpost_path: /usr/local/bin/ngpost
+  nzb_dir: /home/user/nzbup #where the nzb files will be created
+  config: /home/user/.ngPost #where the .ngPost config is located
+telegram:
+  bot_token:  bot_token here
+  nzb_dump_chan: -100123445566 #where all the nzb's will be dumped (make sure bot is admin there)
+  ## which chat or who can access the bot
+  sudoers:
+    - 1234555
+    - 12344555

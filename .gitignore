@@ -1,0 +1,67 @@
+# Environment
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+pip-log.txt
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Pyrogram session
+*.session
+*.session-journal
+
+# Temporary files
+tmp/
+temp/
+downloads/
+*.tmp
+*.temp
+*.log
+
+# ngPost
+ngPost_history.csv
+*.nzb
+*.par2
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.backup
+*.bak
+
+.nzbup.yaml
+ngconfig.yml
+.ngPost
+*.db
+# Ignore binary
+nzbup
